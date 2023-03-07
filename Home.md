@@ -5,7 +5,7 @@ The human cerebral cortex is connected by intricate inter-areal wiring at the ma
 
 ## Run the codes according to the order
 ### step_01_individual_fc_variability
-This folder contains codes to extract the parcel-level BOLD signal based on `Schaefer-400` and `Cammoun-033` atlas, calculate the functional connectivity, and estimate the individual variability of functional connectivity. These codes are almost identical for HCP-D and HCP (or HCP-YA), except for differences in some parameters, such as the session list. We estimated the inter-individual variability and intra-individual variability based on a linear fixed-effects (LME) model, and more details are described in [FC variability](#FC variability). 
+This folder contains codes to extract the parcel-level BOLD signal based on `Schaefer-400` and `Cammoun-033` atlas, calculate the functional connectivity, and estimate the individual variability of functional connectivity. These codes are almost identical for HCP-D and HCP (or HCP-YA), except for differences in some parameters, such as the session list. We estimated the inter-individual variability and intra-individual variability based on a linear fixed-effects (LME) model, and more details are described in [FC variability](#fc-variability). 
 
 (1) step_01_separate_dtseries_left_right.m
 > This script is used to separate the `dtseries.nii` into `L.func.gii` and `R.func.gii`, and exclude the medial wall. The HCP minimal preprocessed fMRI data were post-processed using **xcp-d** (https://xcp-d.readthedocs.io/). Post-processed steps include nuisance regression, filtering and smooth. Post-processed data `*_space-fsLR_den-91k_desc-residual_smooth_bold.dtseries.nii` for each subject was used in the following analyses.
