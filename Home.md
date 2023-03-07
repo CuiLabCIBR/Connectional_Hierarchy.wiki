@@ -122,7 +122,7 @@ This folder contains codes to generate figures and results of `Figure 5. Network
 
 ---
 ### step_07_cognitive_similarity_network
-This folder contains codes to generate figures and results of `Figure 6. Implications of connectional hierarchy in cognitions`. In brief, we acquired the activation probability maps for 123 cognitive terms (listed [here](/step_07_cognitive_similarity_network/cognitive_atlas/cognitive_atlas.csv)) and parcellated these maps using the `Schaefer-400` atlas. Then, we calculated the network of cognitive similarity and compared it with FC variability.
+This folder contains codes to generate figures and results of `Figure 6. Implications of connectional hierarchy in cognitions`. In brief, we acquired the activation probability maps for 123 cognitive terms (listed [here](https://github.com/CuiLabCIBR/Connectional_Hierarchy/step_07_cognitive_similarity_network/cognitive_atlas/cognitive_atlas.csv)) and parcellated these maps using the `Schaefer-400` atlas. Then, we calculated the network of cognitive similarity and compared it with FC variability.
 
 (1) step_01_get_neurosynth_activation_probability_maps.py
 > We used Neurosynth toolbox (https://github.com/neurosynth/neurosynth) to get the activation probability maps for the 123 cognitive terms, and there is a detailed [tutorial](https://nbviewer.org/github/neurosynth/neurosynth/blob/master/examples/neurosynth_demo.ipynb) provided by Neurosynth. The activation probability maps were stored in files named ***association-test_z.nii.gz** in the output of Neurosynth. 
@@ -184,7 +184,7 @@ This folder contains codes to generate figures and results of `Figure 6. Implica
 
 ---
 ### step_08_disorder_similarity_network
-This folder contains codes to generate figures and results of `Figure 7. Implications of connectional hierarchy on brain disorders`. The enigma data used in this study can be found [here](data/enigma_results). The statistical results of cortical abnormality maps
+This folder contains codes to generate figures and results of `Figure 7. Implications of connectional hierarchy on brain disorders`. The enigma data used in this study can be found [here](https://github.com/CuiLabCIBR/Connectional_Hierarchy/data/enigma_results). The statistical results of cortical abnormality maps
 
 (1) step_01_get_enigma_data.m
 > This script is used to load the enigma data used in this study. The cortical abnormality maps from the 13 disorders were first concatenated (68×13), and then reordered from`Desikan-68` to `Cammoun-033`. Particularly,
