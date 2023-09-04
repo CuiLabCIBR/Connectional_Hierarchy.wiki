@@ -13,7 +13,7 @@ This folder contains codes to extract the parcel-level BOLD signal based on `Sch
 (2) step_02_extract_parcel_signals_schaefer400.m
 > This script is used to extract the mean BOLD signal data using `Schaefer-400` atlas. The session list is different between HCP-D and HCP. For HCP-D, **Four rest runs** and **five task runs** were concatenated and separated into **eight runs** to estimate `inter-subject variability` and `intra-subject variability`, respectively. For HCP, four rest runs were concatenated and separated into **twelve runs** to estimate `inter-subject variability` and `intra-subject variability`, respectively.
 
-(2) step_02_extract_parcel_signals_schaefer400.m
+(2) step_02_extract_parcel_signals_cammoun033.m
 > The same as `step_02_extract_parcel_signals_schaefer400.m`, but used the `Cammoun-033` atlas.
 
 (3) step_03_calculate_fc_schaefer400.m
